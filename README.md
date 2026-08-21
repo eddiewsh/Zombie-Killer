@@ -6,12 +6,28 @@
 [![OpenCV](https://img.shields.io/badge/OpenCV-4-5C3EE8?logo=opencv&logoColor=white)](https://opencv.org/)
 [![Arduino](https://img.shields.io/badge/Arduino-Leonardo-00878F?logo=arduino&logoColor=white)](https://www.arduino.cc/)
 [![Unity](https://img.shields.io/badge/Unity-C%23-000000?logo=unity&logoColor=white)](https://unity.com/)
+[![Release](https://img.shields.io/github/v/release/eddiewsh/Zombie-Killer?label=Windows%20build)](https://github.com/eddiewsh/Zombie-Killer/releases/latest)
+
+<p align="center">
+  <img src="docs/screenshots/gameplay-gun.jpg" width="92%" alt="Playing Zombie Killer with the light gun pointed at the laptop" />
+</p>
+<p align="center"><em>Light gun on the monitor — point, shoot, survive.</em></p>
+
+<p align="center">
+  <img src="docs/screenshots/boss-fight.jpg" width="92%" alt="Boss fight and stage clear" />
+</p>
+<p align="center"><em>Boss fight. Clear the pack, then congratulations.</em></p>
 
 <p align="center">
   <img src="docs/screenshots/lightgun-assembled.jpg" width="48%" alt="Assembled light gun with Arduino Leonardo and IR laser" />
   <img src="docs/screenshots/gameplay.jpg" width="48%" alt="First-person on-rail gameplay" />
 </p>
-<p align="center"><em>Left: the light gun. Right: Zombie Killer in play.</em></p>
+
+## Play
+
+Windows build is on [Releases](https://github.com/eddiewsh/Zombie-Killer/releases/latest) (`ZombieKiller-windows.zip`, ~195 MB). GitHub git rejects files over 100 MB, so the player is not in the tree.
+
+Unzip → `Game/fyp.exe`. Mouse works without the light gun. The gun + tracker still map to mouse/keyboard if you want the arcade loop.
 
 ---
 
@@ -139,7 +155,7 @@ No custom gamepad protocol. The game sees a mouse and a keyboard. That is the po
 └── docs/screenshots/          # hardware photos + in-engine stills
 ```
 
-Unity C# (`EnemyAttack`, `Firing`, `Rail`, `ZombieAI`, `Boss`, …) lived in the editor project and is not in this dump. The Windows player binary is omitted on purpose — it is a 30 MB+ tree, not source.
+Unity C# lived in the editor project and is not in this dump (only the compiled `Assembly-CSharp.dll` inside the player). The Windows player is a [Release](https://github.com/eddiewsh/Zombie-Killer/releases/latest), not a git blob — two asset files are over GitHub’s 100 MB git limit.
 
 ---
 
