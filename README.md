@@ -9,12 +9,12 @@
 [![Release](https://img.shields.io/github/v/release/eddiewsh/Zombie-Killer?label=Windows%20build)](https://github.com/eddiewsh/Zombie-Killer/releases/latest)
 
 <p align="center">
-  <img src="docs/screenshots/gameplay-gun.jpg" width="92%" alt="Playing Zombie Killer with the light gun pointed at the laptop" />
+  <img src="docs/screenshots/gameplay-gun.gif" width="92%" alt="Playing Zombie Killer with the light gun pointed at the laptop" />
 </p>
 <p align="center"><em>Light gun on the monitor — point, shoot, survive.</em></p>
 
 <p align="center">
-  <img src="docs/screenshots/boss-fight.jpg" width="92%" alt="Boss fight and stage clear" />
+  <img src="docs/screenshots/boss-fight.gif" width="92%" alt="Boss fight and stage clear" />
 </p>
 <p align="center"><em>Boss fight. Clear the pack, then congratulations.</em></p>
 
